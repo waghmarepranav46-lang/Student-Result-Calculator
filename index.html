@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="eng">
+ <head>
+         <meta charset="UTF-8">
+         <meta name="viewport" content="width=device-width, initial-scale=1.0">
+         <title>Student Result Calculator</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+          <h1>Student <span>Result Calculator</span></h1>
+        <div class="Instruction">
+            <h2> Instructions</h2>
+            <p>1.Enter your obtained marks i subject.</p>
+            <p> 2.Enter your total marks.</p> 
+            <p>3.Click on the Calculate Result Button.
+            </p>
+        </div>
+        <div class="Calculator">
+            <h2>Result Calculator</h2>
+                <label for="name">Name:</label>
+                <input type="text" id="name" placeholder="Enter you Name">
+                <label for="marks1">Subject 1 marks:</label>
+                <input type="number" id="marks1" placeholder="Enter Subject 1 marks">
+                <label for="marks2">Subject 2 marks:</label>
+                <input type="number" id="marks2" placeholder="Enter Subject 2 marks">
+                <label for="marks3">Subject 3 marks:</label>
+                <input type="number" id="marks3" placeholder="Enter Subject 3 marks">
+                <label for="marks4">Enter total marks:</label>
+                <input type="number" id="marks4" placeholder="Enter  total marks">
+                <button  onclick="calculate()"><img src="https://cdn-icons-png.flaticon.com/128/2746/2746021.png"></img> Calculate Result</button>
+        </div>
+        <div class="CalculationResult">
+             <h2><img src="https://cdn-icons-png.flaticon.com/128/0/59.png"> Calculation Result</h2>
+             <div class="row">
+                <p>Student Name:</p>
+                    <span id="studentName">-</span> 
+            </div>
+
+            <div class="row">
+               <p>Total Obtained Marks:</p>
+               <span id="obtainedMarks">0</span>
+            </div>
+
+            <div class="row">
+                 <p>Total Marks:</p>
+                 <span id="totalMarks">0</span>
+            </div>
+
+            <div class="row">
+              <p>Percentage:</p>
+              <span id="percentage">0.00%</span>
+            </div>
+
+            <div class="row">
+              <p>Result:</p>
+              <span id="result">-</span>
+            </div>
+
+            <div class="row">
+              <p>Grade:</p>
+              <span id="grade">-</span>
+            </div>
+
+</div>
+         <script src="script.js"></script>
+
+</body>
+</html>
